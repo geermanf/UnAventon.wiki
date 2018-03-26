@@ -1,1 +1,0 @@
-![](http://s2.subirimagenes.com/fondosycapturas/previo/thump_9843189logo-comprimido.jpg)
