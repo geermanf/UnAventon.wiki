@@ -16,11 +16,13 @@ Un aventón es un proyecto que nace de la idea de disminuir costos de viajes, pa
 
 ### Entregas
 
+[**Ir a sección Entregas**](https://github.com/geermanf/UnAventon/wiki/Entregas)
+
 ***
 
 ### Reuniones internas del equipo
-* 12/03/18: Reunión para definir la primera entrevista con el cliente
-* 20/03/18: Reunión para definir la segunda entrevista con el cliente
+[**Ir a sección Reuniones internas**](https://github.com/geermanf/UnAventon/wiki/Reuniones-Internas)
+
 ***
 
 ![](http://s2.subirimagenes.com/fondosycapturas/previo/thump_9843189logo-comprimido.jpg)
