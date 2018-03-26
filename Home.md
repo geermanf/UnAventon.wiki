@@ -24,5 +24,3 @@ Un aventón es un proyecto que nace de la idea de disminuir costos de viajes, pa
 [**Ir a sección Reuniones internas**](https://github.com/geermanf/UnAventon/wiki/Reuniones-Internas)
 
 ***
-
-![](http://s2.subirimagenes.com/fondosycapturas/previo/thump_9843189logo-comprimido.jpg)
