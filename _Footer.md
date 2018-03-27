@@ -1,1 +1,1 @@
-![](http://s2.subirimagenes.com/imagen/previo/thump_9843478logo-sin-fondo.png)
+![](https://ibb.co/dr8fh7)
