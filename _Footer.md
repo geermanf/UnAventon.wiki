@@ -1,1 +1,1 @@
-![](https://ibb.co/dr8fh7)
+![](https://preview.ibb.co/ePiD27/Logo_sin_fondo.png)
