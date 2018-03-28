@@ -11,6 +11,7 @@ Un aventón es un proyecto que nace de la idea de disminuir costos de viajes, pa
 * Dueño del proyecto: Paolo Biteroti.
 * Empresa de desarrollo: GMAsoft.
 * Equipo de desarrollo: Antonella Rodriguez, Marianela Rodriguez, Germán Flores (grupo 27).
+* Ayudante a cargo : Sebastian Rodriguez Eguren
 
 ***
 
