@@ -1,1 +1,1 @@
-Proximamente
+Aquí se documentara todo lo necesario para respetar convenciones y buenas practicas sobre el desarrollo y diseño de la aplicacion
