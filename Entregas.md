@@ -3,7 +3,11 @@
 ### Primera entrega
 * [Primer Entrevista](https://drive.google.com/open?id=1AbFi4KD-JZa6H5skjuGNoiWIb8JYoCfK)
 * [Segunda Entrevista](https://drive.google.com/open?id=191bgxUjrqRjWhXba6rtNHU8rineGS9_D)
-* [SRS](https://drive.google.com/open?id=1AVbybr6knpV71NpFOgeUoMywmtO2s28x)
+* [SRS v1.00](https://drive.google.com/open?id=1AVbybr6knpV71NpFOgeUoMywmtO2s28x)
+
+### Correcciones
+* [SRS v2.00](https://drive.google.com/open?id=1AwdsbdekXBupFJHrWY1PHYc2oVFQDbat)
+
 
 ***
 
