@@ -8,10 +8,10 @@
 ### Correcciones
 * [SRS v2.00](https://drive.google.com/open?id=1AwdsbdekXBupFJHrWY1PHYc2oVFQDbat)
 
-
 ***
 
 ### Segunda entrega
+* [Diseño de datos](https://drive.google.com/open?id=1CfLexdBW7o36zygBCewd1ujSMvtNCuRX)
 
 ***
 
