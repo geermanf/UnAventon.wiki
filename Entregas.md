@@ -16,3 +16,5 @@
 ***
 
 ### Tercera entrega
+* [Plan de Gestión de Proyecto](https://drive.google.com/open?id=1bkbBGrWL_9AXLta6z-oD8Xu57120PRvl)
+* [Administracion del Tratamiento de Riegos](https://drive.google.com/open?id=1YXUkulvFtYvKn68teFgoWNfR-RvwJsim)
