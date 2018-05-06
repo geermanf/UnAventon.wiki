@@ -5,3 +5,4 @@
 * 03/04/18: Reunión para comenzar DER. Duración: 1 horas.
 * 10/04/18: Reunión para validar y crear historias de usuario. Duración: 2:30 horas.
 * 17/04/18: Reunión para validar y crear historias de usuario. Duración: 3 horas.
+* 25/04/18: Reunión para completar PGP y realizar análisis de riesgos. Duración: 4 horas.
